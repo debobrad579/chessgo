@@ -22,7 +22,7 @@ export function WhiteClock() {
       timestamp={timestamp}
       result={getResult(result, !(undoCount !== 0 && clockType === "per-move"))}
       materialScore={materialScore > 0 ? materialScore : undefined}
-      className="bg-gray-100 text-black hover:bg-gray-200"
+      className="bg-background text-foreground dark:bg-foreground dark:text-primary-foreground"
     />
   )
 }
