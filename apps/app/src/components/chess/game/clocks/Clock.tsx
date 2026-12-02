@@ -61,9 +61,9 @@ export function Clock({
     >
       <div className="flex shrink-0 items-center gap-2">
         {result === "win" ? (
-          <div className="text-green-500">1</div>
+          <div className="text-success">1</div>
         ) : result === "loss" ? (
-          <div className="text-red-500">0</div>
+          <div className="text-destructive">0</div>
         ) : result === "draw" ? (
           <div>1/2</div>
         ) : (
@@ -78,7 +78,7 @@ export function Clock({
           <span
             className={cn(
               "h-2.5 w-2.5 shrink-0 rounded-full",
-              connected ? "bg-green-500" : "bg-red-500",
+              connected ? "bg-success" : "bg-destructive",
             )}
           />
         )}
