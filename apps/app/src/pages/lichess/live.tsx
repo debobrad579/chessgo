@@ -41,7 +41,8 @@ function getResult(state: GameState): Result {
     (state.status === "stalemate" ||
       state.status === "draw" ||
       state.status === "insufficientMaterialClaim" ||
-      state.status === "outoftime")
+      state.status === "outoftime" ||
+      state.status === "timeout")
   ) {
     return "1/2-1/2"
   } else if (
