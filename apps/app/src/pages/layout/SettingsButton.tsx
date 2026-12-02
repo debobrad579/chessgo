@@ -76,9 +76,10 @@ export function SettingsButton({ mobile = false }: { mobile?: boolean }) {
                 </SelectTrigger>
                 <SelectContent>
                   <SelectGroup>
+                    <SelectItem value="system">System</SelectItem>
                     <SelectItem value="light">Light</SelectItem>
                     <SelectItem value="dark">Dark</SelectItem>
-                    <SelectItem value="system">System</SelectItem>
+                    <SelectItem value="onedark">Atom One Dark</SelectItem>
                   </SelectGroup>
                 </SelectContent>
               </Select>

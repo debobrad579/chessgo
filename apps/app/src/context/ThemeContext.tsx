@@ -1,7 +1,7 @@
 import { useLocalStorage } from "@/hooks/useLocalStorage"
 import { createContext, useContext, useEffect, type ReactNode } from "react"
 
-type Theme = "dark" | "light" | "system"
+type Theme = "dark" | "light" | "system" | "onedark"
 
 type ThemeProviderState = {
   theme: Theme
@@ -21,7 +21,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     const root = window.document.documentElement
 
-    root.classList.remove("light", "dark")
+    root.classList.remove("system", "light", "dark", "onedark")
 
     if (theme === "system") {
       const systemTheme = window.matchMedia("(prefers-color-scheme: dark)")

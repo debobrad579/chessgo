@@ -3,7 +3,7 @@
 @source ".";
 @source "../../../packages/ui/src/components/";
 
-@custom-variant dark (&:is(.dark *));
+@custom-variant dark (&:where(.dark *, .onedark *));
 @custom-variant data-active (&[data-state="active"]);
 @custom-variant data-horizontal (&[data-orientation="horizontal"]);
 @custom-variant data-vertical (&[data-orientation="vertical"]);
@@ -109,5 +109,33 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .onedark {
+    --background: 220 13% 18%;
+    --foreground: 219 14% 71%;
+    --card: 220 13% 15%;
+    --card-foreground: 219 14% 71%;
+    --popover: 220 13% 13%;
+    --popover-foreground: 219 14% 71%;
+    --primary: 207 82% 66%;
+    --primary-foreground: 220 13% 13%;
+    --secondary: 220 13% 22%;
+    --secondary-foreground: 219 14% 71%;
+    --muted: 220 13% 22%;
+    --muted-foreground: 221 9% 53%;
+    --accent: 220 13% 25%;
+    --accent-foreground: 219 14% 85%;
+    --destructive: 355 65% 65%;
+    --destructive-foreground: 220 13% 13%;
+    --border: 220 13% 28%;
+    --input: 220 13% 28%;
+    --ring: 207 82% 66%;
+    --radius: 0.5rem;
+    --chart-1: 207 82% 66%;
+    --chart-2: 95 38% 62%;
+    --chart-3: 39 67% 69%;
+    --chart-4: 286 60% 67%;
+    --chart-5: 187 47% 55%;
   }
 }
